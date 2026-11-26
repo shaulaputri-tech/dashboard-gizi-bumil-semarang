@@ -9,7 +9,7 @@ yang **dianalisis terpisah**:
 Semua angka berasal dari sumber resmi pemerintah. **Tidak ada data dummy, simulasi, atau
 estimasi.** Nilai yang tidak valid di sumber dikosongkan dan diberi catatan.
 
-🔗 **Demo:** `https://<nama-app>.streamlit.app` *(isi setelah deploy, lihat [DEPLOY.md](DEPLOY.md))*
+🔗 **Demo langsung:** https://gizi-bumil-semarang.streamlit.app
 
 ## Fitur
 | Tab | Isi |
